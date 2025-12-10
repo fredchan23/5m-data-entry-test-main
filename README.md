@@ -1,89 +1,44 @@
-# (SCTP) Advanced Professional Certificate in Data Science and AI - Technical Assessment
+# Repository: data-science-entry-test (Completed Solutions)
 
-## Brief
+**Purpose:** This repository contains completed solutions for the SCTP data-science entry assessment. All seven question files are implemented under the `src/` directory and have been executed; combined outputs are saved in `results.txt` at the repository root for the assessor to review.
 
-Please click on the `<> CODE🔻 ` button and select "Download ZIP" on the drop-down menu to download the files to your computer. 
+**Status:** Tasks completed — code implemented, verified by running each script, and outputs captured in `results.txt`.
 
-![Screenshot](/assets/screenshot-code.png)
-![Screenshot](/assets/screenshot-download.png)
+**Files of interest:**
 
-The entire assessment should not take you more than **2 hours**.
+- `src/q1.py` through `src/q7.py` : Implementations for Questions 1–7.
+- `results.txt` : Combined run outputs from all scripts (assessor's quick view).
 
-## Expected Audience
+**Quick summary of implementations:**
 
-- Individuals looking to upgrade their skills or make a career switch in the data industry. Potential roles include:
-  - Data Analyst
-  - Data Scientist
-  - Data Engineer
-  - ML Engineer
-  - AI Engineer
-- Those with a background in IT, Engineering, or a related field who are interested in data-focused roles.
-- Full-time professionals seeking to upskill within the tech industry.
+- `q1.py`: `swap(x, y)` — validates numeric inputs, returns `-1` for non-numeric, prints swapped values.
+- `q2.py`: `find_and_replace(lst, find_val, replace_val)` — validates `lst` is a list, replaces occurrences and returns modified list.
+- `q3.py`: `update_dictionary(dct, key, value)` — validates `dct` is a dict, prints original value if key exists, updates and returns dict.
+- `q4.py`: `string_reverse(s)` — validates `s` is a string, returns reversed string.
+- `q5.py`: `check_divisibility(num, divisor)` — validates numeric inputs, handles division-by-zero, returns boolean.
+- `q6.py`: `find_first_negative(lst)` — uses a `while` loop to locate and return first negative or "No negatives".
+- `q7.py`: `Car` class — implements `__init__` and `describe_car()`; example instance created for `2020 Toyota Corolla`.
 
-## References
+**How to run (PowerShell):**
+Run individual scripts:
 
-These references should take you under 40 minutes to complete.
+```
+python src\q1.py
+python src\q2.py
+...
+python src\q7.py
+```
 
-Reference with code practice:
+Run all and recreate `results.txt` (PowerShell one-liner):
 
-- [Variables](https://www.w3schools.com/python/gloss_python_variable_names.asp) (1 minute)
-- [Data Types](https://www.w3schools.com/python/python_datatypes.asp) (1 minute)
-- [Operators](https://www.w3schools.com/python/python_operators.asp) (3 minutes)
-- [Conditions](https://www.w3schools.com/python/python_conditions.asp) (3 minutes)
-- [Lists](https://www.w3schools.com/python/python_lists.asp) (5 minutes)
-- [Dictionaries](https://www.w3schools.com/python/python_dictionaries.asp) (5 minutes)
-- [For Loop](https://www.w3schools.com/python/python_for_loops.asp) (3 minutes)
-- [While Loop](https://www.w3schools.com/python/python_while_loops.asp) (3 minutes)
-- [Functions](https://www.w3schools.com/python/python_functions.asp) (5 minutes)
-- [Objects / Classes](https://www.w3schools.com/python/python_classes.asp) (5 minutes)
-- [Python Scope](https://www.w3schools.com/python/python_scope.asp) (3 minutes)
-- [Python Modules](https://www.w3schools.com/python/python_modules.asp) (3 minutes)
+```
+$results = 'results.txt'; '=== q1.py ===' | Out-File $results -Encoding utf8; python src\q1.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q2.py ===' | Out-File $results -Encoding utf8 -Append; python src\q2.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q3.py ===' | Out-File $results -Encoding utf8 -Append; python src\q3.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q4.py ===' | Out-File $results -Encoding utf8 -Append; python src\q4.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q5.py ===' | Out-File $results -Encoding utf8 -Append; python src\q5.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q6.py ===' | Out-File $results -Encoding utf8 -Append; python src\q6.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q7.py ===' | Out-File $results -Encoding utf8 -Append; python src\q7.py | Out-File $results -Encoding utf8 -Append;
+```
 
-These videos can be helpful in learning Python
+**View results:**
 
-- [Python with Mosh](https://youtu.be/kqtD5dpn9C8)
-- [Python - Traversy Media](https://youtu.be/JJmcL1N2KQs)
+- Open `results.txt` in a text editor to review the combined outputs from all seven scripts.
 
-## Problems
+**Notes for the assessor:**
 
-Please attempt to solve the problems described in the following `.py` files:
-
-- [Question 1](./src/q1.py)
-- [Question 2](./src/q2.py)
-- [Question 3](./src/q3.py)
-- [Question 4](./src/q4.py)
-- [Question 5](./src/q5.py)
-- [Question 6](./src/q6.py)
-- [Question 7](./src/q7.py)
-
-Your code should be easily readable and well-documented with appropriate comments
-to explain how it works. 
-
-### 📝 Use of Generative AI tools ###
-
-Although AI assistance (e.g. ChatGPT) is allowed for coding assignments, you are solely 
-responsible for understanding all submitted code. You should being able to explain your
-code submission and you will be held accountable for the code's functionality and logic.
-
-## Submission Instructions
-
-⚠️ You must have a GitHub account to submit your coding assessment ⚠️
-
-Follow these steps :
-
-- Create a GitHub account (if you don’t already have one) at https://github.com/
-- Create a new repository on GitHub and name it `data-science-entry-test`.
-- Upload your solutions as `*.py` files in the repository.
-- Each question should be in a separate file (`q1.py`, `q2.py`, `q3.py`, `q4.py`, `q5.py`, `q6.py`, `q7.py`).
-- You may also upload them as Jupyter or Collab notebooks.
-- Submit the link to your GitHub repository on the NTU Survey Portal.
-
-If you're unfamiliar with GitHub, start with these beginner-friendly resources:
-
-- [W3Schools Git Tutorial](https://www.w3schools.com/git/)
-- [GitHub Docs: Getting Started](https://docs.github.com/en/get-started)
-
-
-> The ability to self-learn is an important aspect of the SCTP course.
-> Please go through the resources provided and familiarise yourself with the requirements to create the GitHub link for submission.
-
+- All functions return the values specified by the problems; for invalid inputs some functions return `-1` as requested.
