@@ -1,3 +1,6 @@
+import numbers
+
+
 def swap(x, y):
     """
     Task 1
@@ -6,16 +9,12 @@ def swap(x, y):
     - Return -1 if x and y is not numeric, and
     - print the swapped values if both x and y are numeric.
     """
-    try:
-        # Quick numeric check without introducing new variables
-        x + y
-    except TypeError:
+    # Strict numeric check: accept only real numeric types
+    if not isinstance(x, numbers.Number) or not isinstance(y, numbers.Number):
         return -1
 
-    # Swap using only x and y
+    # Swap using only x and y and print swapped values
     x, y = y, x
-
-    # Print swapped values
     print(x, y)
 
 
