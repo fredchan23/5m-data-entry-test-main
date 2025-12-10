@@ -29,12 +29,6 @@ python src\q2.py
 python src\q7.py
 ```
 
-Run all and recreate `results.txt` (PowerShell one-liner):
-
-```
-$results = 'results.txt'; '=== q1.py ===' | Out-File $results -Encoding utf8; python src\q1.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q2.py ===' | Out-File $results -Encoding utf8 -Append; python src\q2.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q3.py ===' | Out-File $results -Encoding utf8 -Append; python src\q3.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q4.py ===' | Out-File $results -Encoding utf8 -Append; python src\q4.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q5.py ===' | Out-File $results -Encoding utf8 -Append; python src\q5.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q6.py ===' | Out-File $results -Encoding utf8 -Append; python src\q6.py | Out-File $results -Encoding utf8 -Append; '' | Out-File $results -Encoding utf8 -Append; '=== q7.py ===' | Out-File $results -Encoding utf8 -Append; python src\q7.py | Out-File $results -Encoding utf8 -Append;
-```
-
 **View results:**
 
 - Open `results.txt` in a text editor to review the combined outputs from all seven scripts.
